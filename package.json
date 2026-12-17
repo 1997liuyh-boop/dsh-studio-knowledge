@@ -1,12 +1,12 @@
 {
   "name": "dsh-studio-knowledge",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "用户自定义学习路线、原创示例及本机学习进度",
   "type": "module",
   "license": "MIT",
   "engines": {
     "node": ">=22",
-    "dsh": "0.2.1-rc.2 || >=0.2.2-rc.1 <0.2.2"
+    "dsh": "0.2.1-rc.2 || >=0.2.2-rc.1 <0.2.2 || >=0.3.0-rc.3 <0.3.1"
   },
   "main": "lib/index.js",
   "exports": {
@@ -43,9 +43,10 @@
       ]
     },
     "compatibility": {
-      "dsh": "0.2.1-rc.2",
+      "dsh": "0.3.0-rc.3",
       "dshReleases": {
-        "0.2.1-rc.2": "experimental"
+        "0.2.1-rc.2": "experimental",
+        "0.3.0-rc.3": "experimental"
       }
     }
   },
